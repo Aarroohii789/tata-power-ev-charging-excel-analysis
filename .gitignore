@@ -1,0 +1,12 @@
+# Raw data / exports
+*.csv
+*.xlsx
+*.xlsm
+*.zip
+
+# Excel temp files
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
