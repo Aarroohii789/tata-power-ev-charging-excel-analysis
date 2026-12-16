@@ -6,9 +6,9 @@ An Excel dashboard project evaluating the performance, profitability, and expans
 
 Tata Power operates EV charging infrastructure across multiple districts in India. Senior management, strategy teams, and operations managers need a decision-ready view of charging demand, station utilisation, customer behaviour, and financial ROI to guide investment, pricing, and expansion decisions.
 
-As a Data Analyst, the objective was to build a **3–4 page Excel dashboard** combining operational data, customer usage, and financial ROI metrics.
+As a Data Analyst, the objective was to build a **4-page Excel dashboard** combining operational data, customer usage, and financial ROI metrics.
 
-## Dashboard pages
+## Dashboard pages (4)
 
 ### Page 1 — Business & Usage Overview
 Tracks charging demand evolution, station capacity against growing demand, and charging behaviour by time of day.
@@ -32,7 +32,7 @@ Evaluates district/project ROI, payback period, CAPEX/land lease/infrastructure 
 
 Full brief: [`docs/business-questions.md`](docs/business-questions.md)
 
-## Key insights from the submitted dashboard
+## Key insights
 
 - Charging demand shows a **positive growth trend**; revenue growth closely follows charging activity.
 - Customer participation remains consistently high, with **peak-hour charging concentrated in specific time periods**.
@@ -58,7 +58,7 @@ Full brief: [`docs/business-questions.md`](docs/business-questions.md)
 ```text
 .
 ├── dashboard/
-│   └── EV_Charging_Network_Dashboard.xlsx
+│   └── excel.milestone_project.xlsx              # Final Excel dashboard workbook
 ├── reports/
 │   └── Tata-Power-EV-Charging-Infrastructure-Analysis.pdf
 ├── docs/
@@ -71,7 +71,7 @@ Full brief: [`docs/business-questions.md`](docs/business-questions.md)
 
 ## View the project
 
-- Excel workbook: [`dashboard/EV_Charging_Network_Dashboard.xlsx`](dashboard/EV_Charging_Network_Dashboard.xlsx)
+- Excel workbook: [`dashboard/excel.milestone_project.xlsx`](dashboard/excel.milestone_project.xlsx)
 - Submitted report: [`reports/Tata-Power-EV-Charging-Infrastructure-Analysis.pdf`](reports/Tata-Power-EV-Charging-Infrastructure-Analysis.pdf)
 
 ## Author
