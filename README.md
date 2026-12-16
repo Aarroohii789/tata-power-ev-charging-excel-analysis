@@ -45,7 +45,7 @@ Full brief: [`docs/business-questions.md`](docs/business-questions.md)
 
 ## Tools & skills demonstrated
 
-- **Microsoft Excel** dashboard design (3–4 pages)
+- **Microsoft Excel** dashboard design (4 dashboard pages)
 - KPI definition and business metrics
 - Pivot-style summaries and visualisations
 - Operational efficiency and utilisation analysis
@@ -57,6 +57,8 @@ Full brief: [`docs/business-questions.md`](docs/business-questions.md)
 
 ```text
 .
+├── dashboard/
+│   └── EV_Charging_Network_Dashboard.xlsx
 ├── reports/
 │   └── Tata-Power-EV-Charging-Infrastructure-Analysis.pdf
 ├── docs/
@@ -69,7 +71,8 @@ Full brief: [`docs/business-questions.md`](docs/business-questions.md)
 
 ## View the project
 
-Open [`reports/Tata-Power-EV-Charging-Infrastructure-Analysis.pdf`](reports/Tata-Power-EV-Charging-Infrastructure-Analysis.pdf) to view the submitted dashboard and analysis.
+- Excel workbook: [`dashboard/EV_Charging_Network_Dashboard.xlsx`](dashboard/EV_Charging_Network_Dashboard.xlsx)
+- Submitted report: [`reports/Tata-Power-EV-Charging-Infrastructure-Analysis.pdf`](reports/Tata-Power-EV-Charging-Infrastructure-Analysis.pdf)
 
 ## Author
 
