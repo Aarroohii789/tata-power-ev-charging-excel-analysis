@@ -2,6 +2,8 @@
 
 An Excel dashboard project evaluating the performance, profitability, and expansion potential of Tata Power's EV charging infrastructure across districts.
 
+**Quick review:** [Excel workbook](dashboard/excel.milestone_project.xlsx) · [Report (PDF)](reports/Tata-Power-EV-Charging-Infrastructure-Analysis.pdf) · [Business brief](docs/business-questions.md)
+
 ## Dashboard pages (4)
 
 1. **Business & Usage Overview** — demand trend, station capacity, time-of-day behaviour (sessions, kWh, revenue, active customers, avg revenue/kWh per session).
@@ -15,12 +17,6 @@ An Excel dashboard project evaluating the performance, profitability, and expans
 - Utilisation varies widely by station — some need capacity expansion, others need operational improvement.
 - Customer segments differ by income tier and battery capacity, affecting charging frequency and revenue.
 - Expansion should prioritise high-demand/high-ROI districts and off-peak/dynamic pricing to balance load.
-
-## Files
-
-- Workbook: [`dashboard/excel.milestone_project.xlsx`](dashboard/excel.milestone_project.xlsx)
-- Report: [`reports/Tata-Power-EV-Charging-Infrastructure-Analysis.pdf`](reports/Tata-Power-EV-Charging-Infrastructure-Analysis.pdf)
-- Brief: [`docs/business-questions.md`](docs/business-questions.md)
 
 ## Author
 
